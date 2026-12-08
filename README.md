@@ -5,7 +5,7 @@
 | 案例 | 內容 | 位置 |
 |---|---|---|
 | 一、AI 交接流程（本頁） | 在 ChatGPT 做到一半，用交接單交給 Claude 接手，並和「沒交接」的情況對照 | 本頁 |
-| 二、報名自動處理（Apps Script） | 報名表單 → AI 分類問題 → 寫入試算表 → 寄確認信 | [`apps-script/`](apps-script/README.md) |
+| 二、報名自動處理（Apps Script） | 報名表單 → AI 分類問題 → 寫入試算表 → 寄確認信（2026-12-08 已實測） | [`apps-script/`](apps-script/README.md) |
 
 ---
 
