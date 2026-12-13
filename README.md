@@ -46,6 +46,11 @@
 
 ## 流程圖
 
+![流程圖：ChatGPT 整理交接單，人工核對後貼給 Claude，Claude 複述、人確認後才做第一步](docs/flow-handoff.png)
+
+<details>
+<summary>看 Mermaid 原始碼版流程圖</summary>
+
 ```mermaid
 flowchart TD
     A[在 ChatGPT 做到一半<br/>方案、時間、報名題目、文案] --> B[請 ChatGPT 照交接單格式整理]
@@ -64,8 +69,10 @@ flowchart TD
     classDef ai fill:#FDE7C8,stroke:#C9781E,color:#3A2A12
     classDef human fill:#D6ECFA,stroke:#2B7BB9,color:#0F2B40
     class A,B,F,I ai
-    class C,D,G,H,J human
+    class C,D,E,G,H,J human
 ```
+
+</details>
 
 橘色是 AI 做的步驟，藍色是人要檢查或決定的地方。整個流程只有兩個關卡：**貼出去之前看交接單**、**接手之後看複述**。
 

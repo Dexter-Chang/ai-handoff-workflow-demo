@@ -12,6 +12,11 @@
 
 ## 流程圖
 
+![流程圖：表單送出後由 AI 分類，寫回試算表，寄信開關打開才寄確認信](../docs/flow-apps-script.png)
+
+<details>
+<summary>看 Mermaid 原始碼版流程圖</summary>
+
 ```mermaid
 flowchart LR
     A[有人送出報名表] --> B[表單回應寫入試算表]
@@ -31,6 +36,8 @@ flowchart LR
     class D ai
     class J,K human
 ```
+
+</details>
 
 橘色是 AI 做的步驟，藍色是人要檢查的地方。
 
