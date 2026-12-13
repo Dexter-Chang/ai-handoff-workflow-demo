@@ -174,4 +174,10 @@ flowchart TD
 | [`docs/screenshots/`](docs/screenshots/) | 關鍵畫面截圖（已裁掉帳號、網址列、工作列等個人資訊） |
 | [`apps-script/`](apps-script/README.md) | 案例二：報名自動處理 |
 
-作者：Dexter
+## 授權
+
+- 文件、模板與流程圖：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hant)，標示作者 Dexter Chang 就可以自由使用與修改。
+- `apps-script/` 的程式碼：[MIT License](apps-script/LICENSE)。
+- 截圖中的第三方介面與商標不在授權範圍內。詳見 [LICENSE](LICENSE)。
+
+作者：Dexter Chang
