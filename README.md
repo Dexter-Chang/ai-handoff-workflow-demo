@@ -1,3 +1,5 @@
+繁體中文 | [English](README.en.md)
+
 # 換 AI 不斷線：用一張交接單，讓 ChatGPT 做到一半的工作交給 Claude 接手
 
 ## 30 秒看懂這個 repo
